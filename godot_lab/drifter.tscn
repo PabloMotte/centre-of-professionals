@@ -3,10 +3,12 @@
 [ext_resource type="Texture2D" uid="uid://dnt4inv5166bn" path="res://icon.svg" id="1_w6qs5"]
 [ext_resource type="Script" uid="uid://b1ivnxuf3qswh" path="res://drifter.gd" id="2_6y2kp"]
 
-[node name="Drifter" type="Sprite2D" unique_id=1950749124]
+[node name="Drifter" type="Sprite2D" unique_id=1950749124 groups=["drifters"]]
 texture = ExtResource("1_w6qs5")
 script = ExtResource("2_6y2kp")
 
 [node name="Speedo" type="Label" parent="." unique_id=870419105]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = -1.0
+offset_top = 74.0
+offset_right = 39.0
+offset_bottom = 97.0
