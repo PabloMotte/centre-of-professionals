@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://d3i4n8h2xc2kd"]
+
+[ext_resource type="Texture2D" uid="uid://dnt4inv5166bn" path="res://icon.svg" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://5o3md5c8iaio" path="res://star.tscn" id="2_0xm2m"]
+
+[node name="Main" type="Node2D" unique_id=1519308494]
+
+[node name="Label" type="Label" parent="." unique_id=515569214]
+offset_left = 4.0
+offset_top = -9.0
+offset_right = 137.0
+offset_bottom = 14.0
+text = "Hello, Godot Lab!"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1021199292]
+position = Vector2(592, 481)
+texture = ExtResource("1_ig7tw")
+
+[node name="Star" parent="." unique_id=831502755 instance=ExtResource("2_0xm2m")]
+position = Vector2(141, 511)
+
+[node name="Star2" parent="." unique_id=1718261566 instance=ExtResource("2_0xm2m")]
+position = Vector2(869, 390)
+
+[node name="Star3" parent="." unique_id=70734782 instance=ExtResource("2_0xm2m")]
+position = Vector2(145, 115)

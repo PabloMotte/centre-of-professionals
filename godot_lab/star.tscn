@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://5o3md5c8iaio"]
+
+[ext_resource type="Texture2D" uid="uid://dnt4inv5166bn" path="res://icon.svg" id="1_46ao5"]
+
+[node name="Star" type="Node2D" unique_id=831502755]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1211015550]
+modulate = Color(1, 1, 0, 1)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_46ao5")
