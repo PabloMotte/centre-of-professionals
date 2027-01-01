@@ -1,7 +1,7 @@
 # centre-of-professionals
 Course for Godot 4.6 by CentreOfProfessionals.com, via HumbleBundle.com
 
-Contining projects possibly covering all the following books:
+Containing projects possibly covering all the following books:
 1. Godot 4: The Complete Game Development Masterclass (Godot 4.6, 2026 Edition)
 1. GDScript Programming: From Beginner to Advanced
 1. C# and .NET Programming for Godot Game Developers
