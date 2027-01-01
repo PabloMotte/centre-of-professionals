@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dnt4inv5166bn" path="res://icon.svg" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://5o3md5c8iaio" path="res://star.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://rpykb2spr27v" path="res://drifter.tscn" id="3_h2yge"]
 
 [node name="Main" type="Node2D" unique_id=1519308494]
 
@@ -24,3 +25,11 @@ position = Vector2(869, 390)
 
 [node name="Star3" parent="." unique_id=70734782 instance=ExtResource("2_0xm2m")]
 position = Vector2(145, 115)
+
+[node name="Drifter" parent="." unique_id=1950749124 instance=ExtResource("3_h2yge")]
+
+[node name="Drifter2" parent="." unique_id=1792761413 instance=ExtResource("3_h2yge")]
+speed = 0.0
+
+[node name="Drifter3" parent="." unique_id=1815296567 instance=ExtResource("3_h2yge")]
+speed = 543.0
