@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DrifterStyle" format=3 uid="uid://2ic4biqi33l8"]
+
+[ext_resource type="Script" uid="uid://daxsbexki8jre" path="res://drifter/drifter_style.gd" id="1_yusnp"]
+
+[resource]
+script = ExtResource("1_yusnp")
+colour = Color(0, 0.8666667, 1, 1)
+speed = 100.0
+size = 0.75
+metadata/_custom_type_script = "uid://daxsbexki8jre"

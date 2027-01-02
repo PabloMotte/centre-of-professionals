@@ -5,6 +5,7 @@ signal speed_changed(new_speed: float)
 signal frozen()
 signal unfrozen()
 
+@export var style: DrifterStyle
 @export var speed := 200.0:
 	set(value):
 		speed = value
@@ -17,6 +18,10 @@ var bounces := 0
 @onready var speedo: Label = $Speedo
 
 func _ready() -> void:
+	if style:
+		modulate = style.colour
+		scale = Vector2.ONE * style.size
+		speed = style.speed
 	speed_changed.connect(_on_speed_changed)
 	_on_speed_changed(speed)
 	

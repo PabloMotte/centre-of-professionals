@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://rpykb2spr27v"]
 
-[ext_resource type="Texture2D" uid="uid://dnt4inv5166bn" path="res://icon.svg" id="1_w6qs5"]
-[ext_resource type="Script" uid="uid://b1ivnxuf3qswh" path="res://drifter.gd" id="2_6y2kp"]
+[ext_resource type="Texture2D" uid="uid://dnt4inv5166bn" path="res://icon.svg" id="1_rphxr"]
+[ext_resource type="Script" uid="uid://b1ivnxuf3qswh" path="res://drifter/drifter.gd" id="2_4h22l"]
 
 [node name="Drifter" type="Sprite2D" unique_id=1950749124 groups=["drifters"]]
-texture = ExtResource("1_w6qs5")
-script = ExtResource("2_6y2kp")
+texture = ExtResource("1_rphxr")
+script = ExtResource("2_4h22l")
 
 [node name="Speedo" type="Label" parent="." unique_id=870419105]
 offset_left = -1.0

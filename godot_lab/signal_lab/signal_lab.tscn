@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://ctq8af6a8s7ht"]
+
+[ext_resource type="Script" uid="uid://tcl6vt6sq2ob" path="res://signal_lab/signal_lab.gd" id="1_fk2my"]
+[ext_resource type="Script" uid="uid://daxsbexki8jre" path="res://drifter/drifter_style.gd" id="2_8j41u"]
+[ext_resource type="Resource" uid="uid://2ic4biqi33l8" path="res://drifter/styles/calm.tres" id="3_h0ggc"]
+[ext_resource type="Resource" uid="uid://6swof3wli10x" path="res://drifter/styles/lively.tres" id="4_6i7qr"]
+[ext_resource type="Resource" uid="uid://b146qbklfoe55" path="res://drifter/styles/frantic.tres" id="5_25frv"]
+[ext_resource type="PackedScene" uid="uid://rpykb2spr27v" path="res://drifter/drifter.tscn" id="6_85cig"]
+
+[node name="SignalLab" type="Node2D" unique_id=1786863591]
+script = ExtResource("1_fk2my")
+styles = Array[ExtResource("2_8j41u")]([ExtResource("3_h0ggc"), ExtResource("4_6i7qr"), ExtResource("5_25frv")])
+
+[node name="ClickMe" type="Button" parent="." unique_id=758068470]
+offset_right = 8.0
+offset_bottom = 8.0
+text = "Click me"
+
+[node name="FreezeAll" type="Button" parent="." unique_id=1223687434]
+offset_left = 140.0
+offset_top = 5.0
+offset_right = 222.0
+offset_bottom = 36.0
+text = "Freeze all"
+
+[node name="Addrifter" type="Button" parent="." unique_id=461215532]
+offset_left = 293.0
+offset_top = 6.0
+offset_right = 375.0
+offset_bottom = 37.0
+text = "Add drifter"
+
+[node name="Counter" type="Label" parent="." unique_id=191105349]
+offset_left = 4.0
+offset_top = 48.0
+offset_right = 66.0
+offset_bottom = 71.0
+text = "Clicks: 0"
+
+[node name="Status" type="Label" parent="." unique_id=717982301]
+unique_name_in_owner = true
+offset_left = 8.0
+offset_top = 82.0
+offset_right = 48.0
+offset_bottom = 105.0
+
+[node name="Ticker" type="Timer" parent="." unique_id=448725951]
+autostart = true
+
+[node name="Drifter" parent="." unique_id=1950749124 instance=ExtResource("6_85cig")]
+position = Vector2(787, 357)
+style = ExtResource("3_h0ggc")
+speed = 300.0
+
+[node name="Drifter2" parent="." unique_id=1049683313 instance=ExtResource("6_85cig")]
+position = Vector2(446, 312)
+style = ExtResource("4_6i7qr")
+speed = 250.0
+
+[node name="Drifter3" parent="." unique_id=1168866151 instance=ExtResource("6_85cig")]
+position = Vector2(619, 136)
+style = ExtResource("5_25frv")
+
+[connection signal="pressed" from="ClickMe" to="." method="_on_click_me_pressed"]
+[connection signal="pressed" from="FreezeAll" to="." method="_on_freeze_all_pressed"]
+[connection signal="pressed" from="Addrifter" to="." method="_on_add_drifter_pressed"]

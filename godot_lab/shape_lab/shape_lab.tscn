@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cl8op27er8uqj"]
+
+[ext_resource type="Texture2D" uid="uid://dnt4inv5166bn" path="res://icon.svg" id="1_pksdb"]
+[ext_resource type="Shape2D" uid="uid://cifw5orjpurjb" path="res://shape_lab/big_box.tres" id="2_hq6ux"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yxbva"]
+size = Vector2(64, 64)
+
+[node name="ShapeLab" type="Node2D" unique_id=493653740]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=725323095]
+texture = ExtResource("1_pksdb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D" unique_id=1654236894]
+shape = ExtResource("2_hq6ux")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=675755390]
+position = Vector2(202, 3)
+texture = ExtResource("1_pksdb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D2" unique_id=706498456]
+shape = SubResource("RectangleShape2D_yxbva")
